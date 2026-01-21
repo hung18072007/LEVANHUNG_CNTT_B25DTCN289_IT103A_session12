@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    width: 100%;
+    height: 450px;
+}
+.course-card {
+    width: 414px;
+    height: 100%;
+}
+.card-header {
+    background-color: #764BA2;
+    width: 414px;
+    height: 200px;
+    opacity: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+.badge {
+    font-size: 16px;
+    padding: 14px 15px 160px 330px;
+    color: #FFFFFF;
+}
+.fa-solid {
+}
+.fa-code {
+}
+.icon {
+}
+.card-body {
+}
+.card-meta {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 15px 16px;
+    align-items: center;
+}
+.category {
+    font-size: 12px;
+    line-height: 12px;
+    font-weight: 700;
+    width: 67px;
+    height: 20px;
+    background-color: #6366F11A;
+    color: #6366F1;
+    border-radius: 6px;
+    border: none;
+}
+.rating {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 25px;
+    width: 26px;
+    height: 26px;
+}
+.fa-star {
+}
+.title {
+    width: 235px;
+    height: 24px;
+    opacity: 1;
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 700;
+    margin: 0 163px 7px 16px;
+}
+.description {
+    width: 364px;
+    height: 45px;
+    opacity: 1;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22.4px;
+    margin: 0 34px 16.6px 16px;
+}
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.time{
+    width: 42px;
+    height: 23px;
+    opacity: 1;
+    font-size: 14px;
+    line-height: 22.4px;
+    font-weight: 400;
+    margin: 0 199px 0 16px;
+}
+.number{
+    width: 92px;
+    height: 23px;
+    opacity: 1;
+    font-size: 14px;
+    line-height: 22.4px;
+    font-weight: 400;
+}
+.line{
+    color: gray;
+    margin: 0 16px;
+}
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+.price {
+    width: 118px;
+    height: 24px;
+    opacity: 1;
+    font-size: 20px;
+    font-weight: 400;
+    color: #6467f1;
+    line-height: 24px;
+}
+
+.btn-detail {
+    background-color: #0d6efd;
+    color: #fff;
+    border: 1px solid gray;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    opacity: 1;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+}
+/* Mobile */
+@media screen and (max-width: 768px) {
+    
+}
+
+/*Tablet*/
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+}
+/*responsive desktop small*/
+@media screen and (min-width: 1024px) and (max-width: 1920px) {
+}
+/*responsive desktop larger*/
+
